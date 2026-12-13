@@ -10,6 +10,6 @@
   "dependencies": {
     "@axe-core/puppeteer": "^4.8.2",
     "chalk": "^4.1.2",
-    "puppeteer": "^21.5.0"
+    "puppeteer-core": "^21.5.0"
   }
 }
