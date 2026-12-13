@@ -10,7 +10,7 @@ async function scanPage(url) {
   const page = await browser.newPage();
   
   try {
-    await page.goto(url, { waitUntil: 'networkidle2', timeout: 60000 });
+    await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
     
     const results = await new AxePuppeteer(page)
       .withTags(['wcag2a', 'wcag2aa', 'wcag2aaa', 'wcag21a', 'wcag21aa', 'wcag21aaa'])
