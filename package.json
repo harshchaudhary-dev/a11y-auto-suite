@@ -1,0 +1,15 @@
+{
+  "name": "a11y-auto-suite",
+  "version": "1.0.0",
+  "description": "Automated accessibility testing suite with CI/CD and auto-remediation for WCAG AAA standards",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scan": "node index.js"
+  },
+  "dependencies": {
+    "@axe-core/puppeteer": "^4.8.2",
+    "chalk": "^4.1.2",
+    "puppeteer": "^21.5.0"
+  }
+}
